@@ -1,0 +1,29 @@
+
+# USB MIDI - Angelet XTS690
+
+Firmware USB MIDI menggunakan STM32F103C8T6.
+
+## Target
+- STM32F103C8T6
+- USB Type-C
+- Keyboard Angelet XTS690
+- 61 tombol
+- Matriks keyboard 8x8
+- USB MIDI ke Android
+
+## Build
+1. Buka GitHub.
+2. Masuk ke repository USB-midi.
+3. Buka tab Actions.
+4. Jalankan Build USB MIDI Firmware.
+5. Tunggu sampai proses build selesai.
+6. Unduh artifact USB-midi-firmware.
+
+## Catatan
+Pemetaan GPIO masih sementara.
+Jangan sambungkan matriks keyboard sebelum
+pemetaan pin STM32 diverifikasi.
+
+PA11 dan PA12 digunakan untuk USB.
+PC13, PC14, PC15 juga perlu diperiksa
+sebelum dipakai sebagai GPIO matriks.
